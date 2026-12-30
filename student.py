@@ -1,4 +1,5 @@
 class Student:
+    """Represents a student using the attributes from the class diagram."""
 
     def __init__(self, studentID, firstName, lastName, email, age):
         self.studentID = studentID
@@ -8,17 +9,12 @@ class Student:
         self.age = age
 
     def getDetails(self):
-        return f"Student ID: {self.studentID}\nName: {self.firstName} {self.lastName}\nEmail: {self.email}\nAge: {self.age}"
+        return (
+            f"Student ID: {self.studentID}\n"
+            f"Name: {self.firstName} {self.lastName}\n"
+            f"Email: {self.email}\n"
+            f"Age: {self.age}"
+        )
 
     def updateEmail(self, email):
         self.email = email
-
-
-student1 = Student(1001, "Ahmet", "Yilmaz", "ahmet@gmail.com", 21)
-
-print(student1.getDetails())
-
-student1.updateEmail("ahmetnew@gmail.com")
-
-print("\nUpdated Student Information:")
-print(student1.getDetails())
